@@ -1,4 +1,3 @@
-Niki es una plataforma donde puedes ver, descargar videos de plataformas conocidas en alta calidad, musica procesada para ser escuchada en alta calidad 
 <p align="center">
   <img src="images/niki-logo.png" alt="Logo de Niki" width="160">
 </p>
@@ -8,6 +7,18 @@ Niki es una plataforma donde puedes ver, descargar videos de plataformas conocid
 <p align="center">
   Reproductor multimedia y gestor de descargas para Windows, desarrollado en Python y PyQt6.<br>
   Sin navegador embebido, sin anuncios y sin dependencias de Microsoft Store.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/PyQt6-Interfaz%20nativa-41CD52?style=flat-square&logo=qt&logoColor=white" alt="PyQt6">
+  <img src="https://img.shields.io/badge/libVLC-Video%20GPU-FF8800?style=flat-square&logo=vlcmediaplayer&logoColor=white" alt="libVLC">
+  <img src="https://img.shields.io/badge/FFmpeg-Audio%20y%20Video-007808?style=flat-square&logo=ffmpeg&logoColor=white" alt="FFmpeg">
+  <img src="https://img.shields.io/badge/yt--dlp-Extractor-D93025?style=flat-square" alt="yt-dlp">
+  <img src="https://img.shields.io/badge/Deno-Runtime%20JS-111827?style=flat-square&logo=deno&logoColor=white" alt="Deno">
+  <img src="https://img.shields.io/badge/PyAV-Respaldo-00A896?style=flat-square" alt="PyAV">
+  <img src="https://img.shields.io/badge/PyInstaller-Portable%20x64-5B21B6?style=flat-square" alt="PyInstaller">
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20%7C%20LTSC-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows">
 </p>
 
 <p align="center">
@@ -247,3 +258,9 @@ python verify_niki.py
 ```
 
 El resultado se genera en `dist\Niki.exe` sin ventana de consola (`console=False`), con `upx=False` para evitar falsos positivos y corrupcion de librerias de Qt, y con las librerias de ejecucion `vcruntime140*.dll` y `msvcp140*.dll` incluidas para equipos recien formateados.
+
+---
+
+## Autoria
+
+Niki fue programada por una persona con asistencia de inteligencia artificial, tanto en la estructura de codigo como en tareas de refactorizacion, depuracion y documentacion. El codigo fuente permanece abierto para su revision y compilacion directa.
